@@ -1,0 +1,10 @@
+# Core offline statistical analysis & plotting (CPU)
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.8
+pyarrow>=14.0
+
+# Optional GPU generation for LLM sampling experiments
+# torch>=2.4
+# transformers>=4.49
